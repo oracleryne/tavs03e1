@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<!--Head-->
+
+<head>
+    <!--Basic Styling-->
+    <style>
+        body {
+            background-color: #774085;
+            background-image: url("https://usagif.com/wp-content/uploads/gif/outerspace-58.gif");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+
+        h1 {
+            color: #E4BEDC;
+            text-shadow: 2px 2px 5px #52317D;
+            text-align: center;
+            font-family: "Nunito", sans-serif;
+        }
+
+        div {
+            display: flex;
+            display: block;
+            margin: auto;
+            width: 50%;
+        }
+
+        #container {
+            width: 400px;
+            height: 400px;
+            position: relative;
+            background: #774085;
+        }
+
+        #animate {
+            width: 50px;
+            height: 50px;
+            position: absolute;
+            background-color: #52317D;
+    </style>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width"/>
+    <title>Big Feb Plans!</title>
+    <link rel="shortcut icon" type="img/jpg" href="images/kottr.png">
+</head>
+
+<!--Body-->
+<body>
+
+    <div>
+        <!--Plan One-->
+        <h1>Plans for February 18th 2027</h1>
+        <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/1osdiOAkBKc?si=fRGu5Hb2O64cDpaD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <!--To make space between the first video and the second video-->
+    <br>
+    <br>
+
+    <div>
+        <!--Plan Two-->
+        <h1>Plans for February 19th 2027</h1>
+        <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/8mN8N5O5ru0?si=wPn5ej6yc1yRoApQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <p><center><button onclick="myMove()">Click Me</button></center></p>
+
+    <div id="container">
+        <div id="animate"></div>
+    </div>
+
+    <script>
+let id = null;
+function myMove() {
+          const elem = document.getElementById("animate");
+          let pos = 0;
+          clearInterval(id);
+          id = setInterval(frame, 5);
+          function frame() {
+            if (pos == 350) {
+              clearInterval(id);
+            } else {
+              pos++;
+              elem.style.top = pos + "px";
+              elem.style.left = pos + "px";
+            }
+          }
+}
+    </script>
+
+</body>
+
+</html>
